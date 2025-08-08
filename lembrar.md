@@ -7,3 +7,5 @@
 &nbsp;
 ### Opções
 [Subtítulo](#subtítulo)
+
+#### Marcas de Linguagem Utilizadas: ** = NEGRITO, * = ITÁLICO, #### = TAMANHO DE TEXTO(TÍTULO, SUBTÍTULO, ETC), [] = LINK DE SEÇÃO, <> = CITAÇÃO e &nbsp = PULAR PARA O PRÓXIMO PARÁGRAFO.
